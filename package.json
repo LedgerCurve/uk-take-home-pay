@@ -1,0 +1,10 @@
+{
+  "name": "uk-take-home-pay",
+  "version": "1.0.0",
+  "description": "UK take-home pay 2026/27 in plain JavaScript: income tax (incl. Scotland), National Insurance, student loan and pension. Tested, no dependencies.",
+  "main": "index.js",
+  "scripts": { "test": "node test.js" },
+  "keywords": ["uk", "take-home-pay", "salary", "income-tax", "national-insurance", "student-loan", "scotland", "paye", "2026-27", "calculator"],
+  "homepage": "https://ledgercurve.github.io/uk-take-home-pay-calculator/",
+  "license": "MIT"
+}
